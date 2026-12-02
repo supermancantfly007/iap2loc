@@ -1,0 +1,5 @@
+# 构建产物（含内置 MFi 身份，绝对不能提交）
+build/
+
+# 上游 iap2loc 二进制与蓝牙桥接 dylib（77MB，不属于源码）
+vendor/
